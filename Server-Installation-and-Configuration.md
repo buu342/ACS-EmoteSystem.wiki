@@ -2,7 +2,7 @@ This page covers everything a server owner needs to enable and configure the emo
 
 ### What WADs do I need?
 
-You need at least two WADs. First, you'll need one of the core WADs. This usually follows the name of `EmoteSystem-CorePORTNAMEHERE-v#.wad` (where `PORTNAMEHERE` refers to the source port which the given core is compatible with, and # being the WAD version), and it contains the base code to get the emote system working. The second WAD you'll need is a collection of emotes for the Emote System to use. An example emote system is provided by this very repository, under the name `EmoteSystem-DefaultEmotes-v#.wad`, which should work on any of the source ports supported by the cores.
+You need at least two WADs. First, you'll need one of the core WADs. This usually follows the name of `EmoteSystem-CorePORTNAMEHERE-v#.wad` (where `PORTNAMEHERE` refers to the source port which the given core is compatible with, and `#` being the WAD version), and it contains the base code to get the emote system working. The second WAD you'll need is a collection of emotes for the Emote System to use. An example emote system is provided by this very repository, under the name `EmoteSystem-DefaultEmotes-v#.wad`, which should work on any of the source ports supported by the cores.
 
 You can load as many emote packs as you want.
 
