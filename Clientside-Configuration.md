@@ -19,4 +19,4 @@ Players have the following clientside options to tailor their emote experience:
 bool emotesystem_client_disabled = false;      // Disable seeing emotes
 bool emotesystem_client_disablesounds = false; // Disable emote sounds
 ```
-You can configure the exact same options in the emote config menu covered in the [Changing the emotes on the wheel](#Changing-the-emotes-on-the-wheel) section by clicking the checkboxes on the bottom of the menu.
+You can configure the exact same options in the emote config menu covered in the [Changing the emotes on the wheel](#changing-the-emotes-on-the-wheel) section by clicking the checkboxes on the bottom of the menu.
