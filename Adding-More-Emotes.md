@@ -28,7 +28,7 @@ ACTOR Emote_Angry : EmoteBase
 }
 ```
 
-### Registering emotes
+### Registering emotes in ACS
 
 Lastly, you need some ACS code to actually register the emotes for users to access them. This is done by calling the `DoomEmotes_RegisterEmote` script in an `OPEN CLIENTSIDE` script. I recommend using `ACS_NamedExecuteAlways` for the task.
 
