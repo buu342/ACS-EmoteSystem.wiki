@@ -14,7 +14,7 @@ The core WAD provides an EmoteBase class which you can derive from if you want (
 
 You can use the following code from the default emotes WAD for your own emote, obviously chaning `XXXX` to match your emote sprites.
 ```
-ACTOR Emote_Angry : EmoteBase
+ACTOR Emote_NAMEHERE : EmoteBase
 {
 	States
 	{
