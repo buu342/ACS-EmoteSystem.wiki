@@ -2,7 +2,7 @@
 
 By default, the emote wheel is bound to the letter `G`. This can be changed by going to `Options -> Customize Controls -> Emotes -> Emote Wheel`. Alternatively, you can bind `+emotewheel` in the console.
 
-To emote, simply press the emote wheel keybind, drag the mouse to the relevant emote, and then let go of the keybind to emote.
+To emote, simply press the emote wheel keybind, drag the mouse to the relevant emote, and then let go of the keybind.
 
 # Changing the emotes on the wheel
 
