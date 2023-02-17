@@ -5,7 +5,7 @@ Adding emotes is relatively easy and is just three steps:
 
 You can use the default emotes WAD as a base for your own WAD.
 
-### Emote Asset requirements
+### Emote asset requirements
 
 The only requirements for your emotes are the following:
 * Emote sprite sizes should be 120x120. Not smaller nor larger. This is to ensure that all emotes look correct in both the wheel and the config menu.
