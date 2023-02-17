@@ -1,8 +1,11 @@
-Adding emotes is relatively easy and is just three steps: Adding the assets, adding the DECORATE code, and adding the ACS code. 
+Adding emotes is relatively easy and is just three steps: 
+1) adding the assets
+2) adding the DECORATE code
+3) adding the ACS code. 
 
 You can use the default emotes WAD as a base for your own WAD.
 
-### Emote requirements
+### Emote Asset requirements
 
 The only requirements for your emotes are the following:
 * Emote sprite sizes should be 120x120. Not smaller nor larger. This is to ensure that all emotes look correct in both the wheel and the config menu.
