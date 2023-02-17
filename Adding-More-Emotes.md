@@ -1,7 +1,7 @@
 Adding emotes is relatively easy and is just three steps: 
-1) adding the assets
-2) adding the DECORATE code
-3) adding the ACS code. 
+1) Adding the assets
+2) Adding the DECORATE code
+3) Adding the ACS code. 
 
 You can use the default emotes WAD as a base for your own WAD.
 
