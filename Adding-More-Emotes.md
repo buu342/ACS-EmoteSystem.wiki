@@ -1,4 +1,6 @@
-Adding emotes is relatively easy. You can use the default emotes WAD as a base for your own WAD.
+Adding emotes is relatively easy and is just three steps: Adding the assets, adding the DECORATE code, and adding the ACS code. 
+
+You can use the default emotes WAD as a base for your own WAD.
 
 ### Emote requirements
 
