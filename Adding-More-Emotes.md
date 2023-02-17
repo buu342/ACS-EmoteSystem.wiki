@@ -12,7 +12,7 @@ That is basically it.
 
 The core WAD provides an EmoteBase class which you can derive from if you want (it's not required, you can do them as you please). The only major requirement for an emote is that it is clientside, which is set with the `+CLIENTSIDEONLY` flag.
 
-You can use the following code from the default emotes WAD for your own emotes, obviously changing `XXXX` to match your emote sprites.
+You can use the following code from the default emotes WAD for your own emotes, obviously changing `XXXX` to match your emote sprites and `NAMEHERE` to whatever the emote should be called..
 ```
 ACTOR Emote_NAMEHERE : EmoteBase
 {
